@@ -81,4 +81,6 @@ npm start
 
 ---
 
-## License
+## Author
+
+Siddhant Sharma 
