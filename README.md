@@ -50,7 +50,7 @@ Client Request
 
 ### Installation
 ```bash
-git clone https://github.com<your-username>/caching-reverse-proxy-server.git
+git clone https://github.com<username>/caching-reverse-proxy-server.git
 cd caching-reverse-proxy-server
 npm install
 ```
