@@ -7,3 +7,8 @@
 // - Retrieve cache entries.
 // - Delete cache entries.
 // // - Clear the cache.
+
+const cache = new Map()
+
+
+export { cache }
